@@ -6,10 +6,5 @@
     </td>
     <td>
 
-### ¡Hola! 👋 Soy [Tu Nombre / Alias]
 
-- Estudiante de Ingeniería en Informática
-
-</td>
-  </tr>
 </table>
